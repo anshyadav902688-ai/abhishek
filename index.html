@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Memory Sequence Game</title>
+    
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🧠 Memory Sequence Game</h1>
+    <p>Watch the pattern and repeat it!</p>
+
+    <h2>Level: <span id="level">0</span></h2>
+
+    <div class="game-container">
+        <div class="btn red" onclick="handleClick('red')"></div>
+        <div class="btn green" onclick="handleClick('green')"></div>
+        <div class="btn blue" onclick="handleClick('blue')"></div>
+        <div class="btn yellow" onclick="handleClick('yellow')"></div>
+    </div>
+
+    <button onclick="startGame()">Start Game</button>
+
+    <h3 id="status"></h3>
+
+    <!-- Link JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
